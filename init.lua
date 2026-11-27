@@ -868,6 +868,8 @@ do
 
     asm_lsp = {}, -- assembly
 
+    bashls = {}, -- bash
+
     html = {}, -- HTML
 
     cssls = {}, -- CSS

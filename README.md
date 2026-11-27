@@ -53,6 +53,7 @@ manson-tool-installer
 
 ## LSPs
 asm-lsp - assembly \
+bash-language-server - bash \
 basedpyright - Python\
 clangd - c and c++\
 css-lsp - css\
