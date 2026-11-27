@@ -83,4 +83,4 @@ yamllint
 
 ## Plans
 Add a \<leader\>gs [g]it [s]tatus\
-Add a \<leader\>gPl [g]it [P]ush --force-with-[l]ease
+Add a keymap for lua vim.lsp.buf.code_action()
