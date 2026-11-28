@@ -84,4 +84,3 @@ yamllint
 
 ## Plans
 Add a \<leader\>gs [g]it [s]tatus\
-Add a keymap for lua vim.lsp.buf.code_action()
