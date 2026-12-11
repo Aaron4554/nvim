@@ -84,3 +84,4 @@ yamllint
 
 ## Plans
 Add a \<leader\>gs [g]it [s]tatus\
+Add sphamba/smear-cursor plugin
