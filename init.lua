@@ -561,6 +561,10 @@ do
   -- any other, such as 'tokyonight-storm', 'tokyonight-moon', or 'tokyonight-day'.
   vim.cmd.colorscheme 'catppuccin-frappe'
 
+  -- Cursor smear
+  vim.pack.add { gh 'sphamba/smear-cursor.nvim' }
+  require('smear_cursor').setup {}
+
   -- Highlight todo, notes, etc in comments
   vim.pack.add { gh 'folke/todo-comments.nvim' }
   require('todo-comments').setup { signs = false }
