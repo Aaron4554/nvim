@@ -10,6 +10,7 @@ Min 10 lines above and below cursor\
 Ask to save unsaved changes\
 Yank Highlighting\
 Color: catppuccin-frappe\
+Cursor color: Purple\
 background: transparent
 
 ## Keymaps
