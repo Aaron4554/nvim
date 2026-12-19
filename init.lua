@@ -445,7 +445,7 @@ local function gh(repo) return 'https://github.com/' .. repo end
 
 -- ============================================================
 -- SECTION 4: UI / CORE UX PLUGINS
--- guess-indent, gitsigns, which-key, colorscheme, todo-comments, mini modules
+-- guess-indent, gitsigns, which-key, colorscheme, todo-comments, mini modules, markview
 -- ============================================================
 do
   -- [[ Installing and Configuring Plugins ]]
@@ -622,6 +622,13 @@ do
   -- cursor location to LINE:COLUMN
   ---@diagnostic disable-next-line: duplicate-set-field
   statusline.section_location = function() return '%2l:%-2v' end
+
+  vim.pack.add { gh 'OXY2DEV/markview.nvim' }
+  require('markview').setup {
+    preview = {
+      icon_provider = 'mini',
+    },
+  }
 
   -- ... and there is more!
   --  Check out: https://github.com/nvim-mini/mini.nvim
