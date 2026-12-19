@@ -627,6 +627,8 @@ do
   require('markview').setup {
     preview = {
       icon_provider = 'mini',
+      hybrid_modes = { 'n', 'v', 'V' },
+      linewise_hybrid_mode = true,
     },
   }
 
