@@ -343,6 +343,10 @@ do
     end)
   end, { desc = '[g]it [P]ush --force-with-[l]ease' })
 
+  -- Markview
+  -- Markview split toggle
+  vim.keymap.set('n', 'ms', function() vim.cmd 'Markview splitToggle' end)
+
   -- Keybinds to make split navigation easier.
   --  Use CTRL+<hjkl> to switch between windows
   --
