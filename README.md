@@ -37,25 +37,33 @@ Leader ' '\
 \<leader\>tb [t]oggle git show [b]lame line\
 \<leader\>tw [t]oggle git intra-line [w]ord diff\
 ih text object [i]inside [h]unk
+ms [m]arkview [s]plitToggle
 
 ## Packages
 Package manager: vim.pack\
 guess-indent\
 gitsigns\
 which-key\
+smear-cursor\
 todo-comments\
 mini: icons, ai, surround, pairs, statusline\
-telescope\
+dashboard\
+markview\
+plenary\
+telescope: ui-select, fzf-native\
 fidget\
-nvim-lspconfig\
-mason\
-mason-lspconfig\
-manson-tool-installer
+nvim: lsp-config, lint ts-autotag tree-sitter, tree\
+mason: mason-lspconfig manson-tool-installer\
+conform\
+LuaSnip\
+friendly-snippets
+blink\
+nui
 
 ## LSPs
 asm-lsp - assembly \
-bash-language-server - bash \
 basedpyright - Python\
+bash-language-server - bash \
 clangd - c and c++\
 css-lsp - css\
 csskit - css\
@@ -63,6 +71,7 @@ gopls - golang\
 html-lsp -- HTML\
 jdtls - java\
 lua-language-server - lua\
+postgres-language-server - postgreSQL\
 ruff - python\
 rust_analyzer - rust\
 stylua - lua\
@@ -78,11 +87,8 @@ stylua
 ## Linters
 csskit\
 htmlhint\
+postgres-language-server - postgreSQL\
 ruff\
 typos\
 write-good\
 yamllint
-
-## Plans
-Add a \<leader\>gs [g]it [s]tatus\
-Add a keybind for Markview splitToggle
