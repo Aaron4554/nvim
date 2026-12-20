@@ -569,6 +569,7 @@ do
   vim.pack.add { gh 'sphamba/smear-cursor.nvim' }
   require('smear_cursor').setup {
     transparent_bg_fallback_color = '#303446',
+    smear_insert_mode = false,
   }
 
   -- Highlight todo, notes, etc in comments
