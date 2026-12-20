@@ -445,7 +445,7 @@ local function gh(repo) return 'https://github.com/' .. repo end
 
 -- ============================================================
 -- SECTION 4: UI / CORE UX PLUGINS
--- guess-indent, gitsigns, which-key, colorscheme, todo-comments, mini modules, markview
+-- guess-indent, gitsigns, which-key, colorscheme, cursor color, cursor_smear, todo-comments, mini modules, dashboard, markview
 -- ============================================================
 do
   -- [[ Installing and Configuring Plugins ]]
