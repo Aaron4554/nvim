@@ -623,6 +623,35 @@ do
   ---@diagnostic disable-next-line: duplicate-set-field
   statusline.section_location = function() return '%2l:%-2v' end
 
+  vim.pack.add { gh 'nvimdev/dashboard-nvim' }
+
+  require('dashboard').setup {
+    theme = 'hyper',
+    config = {
+      week_header = { enable = true },
+      shortcut = {
+        { desc = ' Update', group = '@property', action = function() vim.pack.update() end, key = 'u' },
+        { icon = ' ', icon_hl = '@variable', desc = 'Files', group = 'Label', action = 'Telescope find_files', key = 'f' },
+      },
+      packages = { enable = true },
+      project = {
+        enable = true,
+        limit = 8,
+        icon = ' ',
+        label = 'Recently Projects:',
+        action = function(path) vim.cmd('Telescope find_files cwd=' .. path) end,
+      },
+      mru = {
+        enable = true,
+        limit = 10,
+        icon = ' ',
+        label = 'Most Recent Files:',
+        cwd_only = false,
+      },
+      footer = {},
+    },
+  }
+
   vim.pack.add { gh 'OXY2DEV/markview.nvim' }
   require('markview').setup {
     preview = {
