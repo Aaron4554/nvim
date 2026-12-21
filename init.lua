@@ -635,12 +635,14 @@ do
     config = {
       week_header = { enable = true },
       shortcut = {
-        { desc = ' Update', group = '@property', action = function() vim.pack.update() end, key = 'u' },
-
         {
-          desc = ' Update Mason packages',
+          desc = ' Update',
           group = '@property',
           action = function()
+            -- update packages
+            vim.pack.update()
+
+            -- Update Mason packages
             local registry = require 'mason-registry'
 
             local function echo(msg)
@@ -678,7 +680,7 @@ do
               end
             end)
           end,
-          key = 'U',
+          key = 'u',
         },
 
         { icon = ' ', icon_hl = '@variable', desc = 'Files', group = 'Label', action = 'Telescope find_files', key = 'f' },
