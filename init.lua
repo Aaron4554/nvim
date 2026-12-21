@@ -636,6 +636,51 @@ do
       week_header = { enable = true },
       shortcut = {
         { desc = ' Update', group = '@property', action = function() vim.pack.update() end, key = 'u' },
+
+        {
+          desc = ' Update Mason packages',
+          group = '@property',
+          action = function()
+            local registry = require 'mason-registry'
+
+            local function echo(msg)
+              vim.schedule(function() print(msg) end)
+            end
+
+            local function notify(msg, level)
+              vim.schedule(function() vim.notify(msg, level or vim.log.levels.INFO) end)
+            end
+
+            registry.refresh(function()
+              local outdated = {}
+              for _, pkg in ipairs(registry.get_installed_packages()) do
+                local installed_version = pkg:get_installed_version()
+                local latest_version = pkg:get_latest_version()
+                if installed_version ~= latest_version then table.insert(outdated, pkg) end
+              end
+
+              if #outdated == 0 then print 'nothing for mason to update' end
+              local pending = #outdated
+              local errors = {}
+
+              for _, pkg in ipairs(outdated) do
+                echo('updating ' .. pkg.name .. '...')
+                pkg:install(nil, function(success, err)
+                  if success then
+                    echo('updated ' .. pkg.name)
+                  else
+                    local msg = ('%s failed %s'):format(pkg.name, tostring(err))
+                    table.insert(errors, msg)
+                  end
+                  pending = pending - 1
+                  if pending == 0 and #errors > 0 then notify(table.concat(errors, '\n'), vim.log.levels.ERROR) end
+                end)
+              end
+            end)
+          end,
+          key = 'U',
+        },
+
         { icon = ' ', icon_hl = '@variable', desc = 'Files', group = 'Label', action = 'Telescope find_files', key = 'f' },
       },
       packages = { enable = true },
