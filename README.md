@@ -15,29 +15,31 @@ background: transparent
 
 ## Keymaps
 Leader ' '\
-\<Esc\> clear search highlights\
-\<leader\>ga [g]it [a]dd\
-\<leader\>gc [g]it [c]ommit\
-\<leader\>gm [g]it commit --a[m]end
-\<leader\>gp [g]it [p]ull\
-\<leader\>gP [g]it [P]ush\
-\<leader\>gPl [g]it [P]ush force-with-[l]ease\
-]c Jump to next git [c]hange\
-\<leader\>gs [g]it[s]tage hunk\
-\<leader\>gr [g]it [r]evert hunk\
-\<leader\>gS [g]it [S]tage buffer\
-\<leader\>gR [g]it [R]eset buffer\
-\<leader\>gh [g]it preview [h]unk\
-\<leader\>gi [g]it preview hunk [i]nline\
-\<leader\>gb [g]it [b]lame line\
-\<leader\>gd [g]it [d]iff against index\
-\<leader\>gD [g]it [D]iff against last commit\
-\<leader\>gQ [g]it [Q]uickfix list (all files in repo)\
-\<leader\>gq [g]it hunk [q]uickfix list (all changes in this file)\
-\<leader\>tb [t]oggle git show [b]lame line\
-\<leader\>tw [t]oggle git intra-line [w]ord diff\
-ih text object [i]inside [h]unk
-ms [m]arkview [s]plitToggle
+'n' \<Esc\> clear search highlights\
+'n' \<leader\>q Open diagnostic [q]uickfix list
+'t' \<Esc\>\<Esc\> Exit terminal mode
+'n' \<leader\>ga [g]it [a]dd\
+'n' \<leader\>gc [g]it [c]ommit\
+'n' \<leader\>gm [g]it commit --a[m]end
+'n' \<leader\>gp [g]it [p]ull\
+'n' \<leader\>gP [g]it [P]ush\
+'n' \<leader\>gPl [g]it [P]ush force-with-[l]ease\
+'n' ]c Jump to next git [c]hange\
+'n & v' \<leader\>gs [g]it[s]tage hunk\
+'n & v' \<leader\>gr [g]it [r]evert hunk\
+'n' \<leader\>gS [g]it [S]tage buffer\
+'n' \<leader\>gR [g]it [R]eset buffer\
+'n' \<leader\>gh [g]it preview [h]unk\
+'n' \<leader\>gi [g]it preview hunk [i]nline\
+'n' \<leader\>gb [g]it [b]lame line\
+'n' \<leader\>gd [g]it [d]iff against index\
+'n' \<leader\>gD [g]it [D]iff against last commit\
+'n' \<leader\>gQ [g]it [Q]uickfix list (all files in repo)\
+'n' \<leader\>gq [g]it hunk [q]uickfix list (all changes in this file)\
+'n' \<leader\>tb [t]oggle git show [b]lame line\
+'n' \<leader\>tw [t]oggle git intra-line [w]ord diff\
+'o & x' ih text object [i]nside [h]unk
+'n' ms [m]arkview [s]plitToggle
 
 ## Packages
 Package manager: vim.pack\
