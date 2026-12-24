@@ -24,6 +24,7 @@ Leader ' '\
 'n' \<leader\>gp [g]it [p]ull\
 'n' \<leader\>gP [g]it [P]ush\
 'n' \<leader\>gPl [g]it [P]ush force-with-[l]ease\
+'n' ms [m]arkview [s]plitToggle\
 'n' ]c Jump to next git [c]hange\
 'n & v' \<leader\>gs [g]it[s]tage hunk\
 'n & v' \<leader\>gr [g]it [r]evert hunk\
@@ -39,7 +40,6 @@ Leader ' '\
 'n' \<leader\>tb [t]oggle git show [b]lame line\
 'n' \<leader\>tw [t]oggle git intra-line [w]ord diff\
 'o & x' ih text object [i]nside [h]unk
-'n' ms [m]arkview [s]plitToggle
 
 ## Packages
 Package manager: vim.pack\
