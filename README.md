@@ -26,6 +26,7 @@ Leader ' '\
 'n' \<leader\>gPl [g]it [P]ush force-with-[l]ease\
 'n' ms [m]arkview [s]plitToggle\
 'n' ]c Jump to next git [c]hange\
+'n' [c Jump to previous git [c]hange
 'n & v' \<leader\>gs [g]it[s]tage hunk\
 'n & v' \<leader\>gr [g]it [r]evert hunk\
 'n' \<leader\>gS [g]it [S]tage buffer\
