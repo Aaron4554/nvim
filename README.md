@@ -40,7 +40,9 @@ Leader ' '\
 'n' \<leader\>gq [g]it hunk [q]uickfix list (all changes in this file)\
 'n' \<leader\>tb [t]oggle git show [b]lame line\
 'n' \<leader\>tw [t]oggle git intra-line [w]ord diff\
-'o & x' ih text object [i]nside [h]unk
+'o & x' ih text object [i]nside [h]unk\
+'n' \<leader\>sh [s]earch [h]elp\
+'n' \<leader\> sk [s]earch [k]eymapsaps\
 
 ## Packages
 Package manager: vim.pack\
