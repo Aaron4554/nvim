@@ -43,6 +43,9 @@ Leader ' '\
 'o & x' ih text object [i]nside [h]unk\
 'n' \<leader\>sh [s]earch [h]elp\
 'n' \<leader\> sk [s]earch [k]eymapsaps\
+'n' \<leader\> sf [s]earch [f]iles\
+'n' \<leader\> ss [s]earch [s]elect Telescope\
+'n' \<leader\> sw [s]earch current [w]ord
 
 ## Packages
 Package manager: vim.pack\
