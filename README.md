@@ -42,10 +42,13 @@ Leader ' '\
 'n' \<leader\>tw [t]oggle git intra-line [w]ord diff\
 'o & x' ih text object [i]nside [h]unk\
 'n' \<leader\>sh [s]earch [h]elp\
-'n' \<leader\> sk [s]earch [k]eymapsaps\
-'n' \<leader\> sf [s]earch [f]iles\
-'n' \<leader\> ss [s]earch [s]elect Telescope\
-'n' \<leader\> sw [s]earch current [w]ord
+'n' \<leader\>sk [s]earch [k]eymapsaps\
+'n' \<leader\>sf [s]earch [f]iles\
+'n' \<leader\>ss [s]earch [s]elect Telescope\
+'n' \<leader\>sw [s]earch current [w]ord\
+'n' \<leader\>sg [s]earch by [g]rep\
+'n' \<leader\>sd [s]earch [d]iagnostics\
+'n' \<leader\>sr [s]earch [r]esume
 
 ## Packages
 Package manager: vim.pack\
