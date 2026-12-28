@@ -48,7 +48,10 @@ Leader ' '\
 'n' \<leader\>sw [s]earch current [w]ord\
 'n' \<leader\>sg [s]earch by [g]rep\
 'n' \<leader\>sd [s]earch [d]iagnostics\
-'n' \<leader\>sr [s]earch [r]esume
+'n' \<leader\>sr [s]earch [r]esume\
+'n' \<leader\>s. [s]earch recent files ('.' for repeat)\
+'n' \<leader\>sc [s]earch [c]ommands\
+'n' \<leader\>\<leader\> [\<leader\>] find existing buffers
 
 ## Packages
 Package manager: vim.pack\
