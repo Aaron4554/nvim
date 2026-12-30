@@ -1089,6 +1089,7 @@ do
     markdown = { 'write_good' },
     text = { 'write_good' },
     ['*'] = { 'typos' },
+    python = { 'ruff' },
   }
   vim.api.nvim_create_autocmd(
     { 'BufReadPost', 'BufWritePost', 'InsertLeave' },
