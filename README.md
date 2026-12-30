@@ -51,7 +51,17 @@ Leader ' '\
 'n' \<leader\>sr [s]earch [r]esume\
 'n' \<leader\>s. [s]earch recent files ('.' for repeat)\
 'n' \<leader\>sc [s]earch [c]ommands\
-'n' \<leader\>\<leader\> \[\<leader\>\] find existing buffers
+'n' \<leader\>\<leader\> \[\<leader\>\] find existing buffers\
+'n' grr [g]oto [r]eferences\
+'n' gri [g]oto [i]mplementation\
+'n' grd [g]oto [d]efinition\
+'n' gO Open Document Symbols\
+'n' gW Open Worjspace Symbols\
+'n' grt [g]oto [t]ype Definition\
+'n' \<leader\>/ [/] Fuzzily search in current buffer\
+'n' \<leader\>s/ [S]earch [/] in Open Files\
+'n' \<leader\>sn [S]earch [N]eovim files\
+'n & v' \<leader\>f [F]ormat buffer
 
 ## Packages
 Package manager: vim.pack\
