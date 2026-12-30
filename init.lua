@@ -1068,8 +1068,8 @@ do
   -- You can press `g?` for help in this menu.
   local ensure_installed = vim.tbl_keys(servers or {})
   vim.list_extend(ensure_installed, {
-    'htmlhint',
     'csskit',
+    'htmlhint',
     'typos',
     'write-good',
     'yamllint',
@@ -1084,6 +1084,7 @@ do
   end
   local lint = require 'lint'
   lint.linters_by_ft = {
+    css = { 'csskit' },
     html = { 'htmlhint' },
     yaml = { 'yamllint' },
     markdown = { 'write_good' },
