@@ -1070,10 +1070,10 @@ do
   vim.list_extend(ensure_installed, {
     'csskit',
     'htmlhint',
+    'prettier',
     'typos',
     'write-good',
     'yamllint',
-    'prettier',
   })
 
   require('mason-tool-installer').setup { ensure_installed = ensure_installed }
@@ -1086,11 +1086,11 @@ do
   lint.linters_by_ft = {
     css = { 'csskit' },
     html = { 'htmlhint' },
-    yaml = { 'yamllint' },
     markdown = { 'write_good' },
-    text = { 'write_good' },
-    ['*'] = { 'typos' },
     python = { 'ruff' },
+    text = { 'write_good' },
+    yaml = { 'yamllint' },
+    ['*'] = { 'typos' },
   }
   vim.api.nvim_create_autocmd(
     { 'BufReadPost', 'BufWritePost', 'InsertLeave' },
