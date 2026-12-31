@@ -88,25 +88,20 @@ P.S. You can delete this when you're done too. It's your config now! :)
 -- SECTION 1: OPTIONS
 -- Core Neovim settings, leaders, options
 -- ============================================================
-do
-  require 'options'
-end
+vim.loader.enable()
+require 'options'
 
 -- ============================================================
 -- SECTION 2: KEYMAPS & AUTOCMDS
 -- basic keymaps, basic autocmds
 -- ============================================================
-do
-  require 'keymaps'
-end
+require 'keymaps'
 
 -- ============================================================
 -- SECTION 3: PLUGIN MANAGER INTRO
 -- vim.pack intro, build hooks
 -- ============================================================
-do
-  require 'pluginMan'
-end
+require 'pluginMan'
 
 --- Because most plugins are hosted on GitHub, you can use the helper
 --- function to have less repetition in the following sections.
